@@ -1,0 +1,13 @@
+{
+  "critic1_cohens_d": 2.00974147469588,
+  "critic1_permutation_p": 0.0165,
+  "critic1_advance_warning_n": 24,
+  "critic1_advance_warning_median": 35.0,
+  "critic2_lagged_rho": -0.37115374447904503,
+  "critic2_lagged_p": 0.173192762202196,
+  "critic2_contemporaneous_rho": 0.43301270189221924,
+  "critic2_contemporaneous_p": 0.1069075395762958,
+  "critic4_gmi_vs_treated_rho": -0.5329480400990121,
+  "critic4_gmi_vs_treated_p": 0.03353292578624218,
+  "critic5_tbbt_negative_gmi_fraction": 0.5909090909090909
+}

@@ -1,0 +1,16 @@
+{
+  "n_combined": 41,
+  "n_reddit": 16,
+  "n_tbbt": 25,
+  "spearman_reddit_rho": -0.5739440431835515,
+  "spearman_reddit_p": 0.02008022834833349,
+  "spearman_tbbt_rho": 0.17255773293951165,
+  "spearman_tbbt_p": 0.4094673821160789,
+  "spearman_combined_rho": -0.024162242298974755,
+  "spearman_combined_p": 0.8808032532586774,
+  "bootstrap_95ci_lo": -0.3207871948203018,
+  "bootstrap_95ci_hi": 0.2775007563953097,
+  "kruskal_wallis_H": 0.3823350108179966,
+  "kruskal_wallis_p": 0.8259942180633214,
+  "significant": false
+}

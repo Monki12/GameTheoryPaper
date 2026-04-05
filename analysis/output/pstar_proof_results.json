@@ -1,0 +1,10 @@
+{
+  "n_communities": 14,
+  "n_inverted_u": 3,
+  "frac_inverted_u": 0.21428571428571427,
+  "binomial_p": 0.9935302734375,
+  "mann_whitney_p_tnorm": null,
+  "spearman_rho_dist_pstar": null,
+  "spearman_p_dist_pstar": null,
+  "tbbt_inverted_u_frac": 0.64
+}

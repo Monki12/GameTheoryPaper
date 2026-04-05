@@ -1,0 +1,92 @@
+{
+  "cohort": "SE_2019_Monica",
+  "N": 10,
+  "intervention_date": "2019-09-27",
+  "spearman_rho": 0.32121212121212117,
+  "spearman_p": 0.3654683104386702,
+  "ci_lo_95": -0.509433962264151,
+  "ci_hi_95": 0.8838895781637718,
+  "significant": false,
+  "sites": [
+    {
+      "site": "christianity.stackexchange.com",
+      "C_g_star_ratio": 410.1678893275835,
+      "post_slope": 0.027006727051220928,
+      "Q_fit": -0.15459074528286076,
+      "g_star": 0.0006227931100811229,
+      "C_pre_mean": 0.25544973544973554
+    },
+    {
+      "site": "law.stackexchange.com",
+      "C_g_star_ratio": 279.38208301170914,
+      "post_slope": 0.0026926262465750785,
+      "Q_fit": -0.3109864484050644,
+      "g_star": 0.00033280342151377555,
+      "C_pre_mean": 0.09297931313594246
+    },
+    {
+      "site": "meta.stackoverflow.com",
+      "C_g_star_ratio": 44.04118443151699,
+      "post_slope": 0.00985571779525846,
+      "Q_fit": -0.5707071782427533,
+      "g_star": 0.008636865663236685,
+      "C_pre_mean": 0.38037779358484314
+    },
+    {
+      "site": "workplace.stackexchange.com",
+      "C_g_star_ratio": 27.960734263868503,
+      "post_slope": -0.0067079228576203695,
+      "Q_fit": -0.3831459204655461,
+      "g_star": 0.011757815862006558,
+      "C_pre_mean": 0.3287571648410633
+    },
+    {
+      "site": "skeptics.stackexchange.com",
+      "C_g_star_ratio": 15.325816273237566,
+      "post_slope": -0.007643413316383283,
+      "Q_fit": -0.15278413805103175,
+      "g_star": 0.01142727225812414,
+      "C_pre_mean": 0.17513227513227514
+    },
+    {
+      "site": "photo.stackexchange.com",
+      "C_g_star_ratio": 11.630438506087813,
+      "post_slope": 0.0028955453149001552,
+      "Q_fit": -0.26402278124379186,
+      "g_star": 0.018485565531287856,
+      "C_pre_mean": 0.21499523316189992
+    },
+    {
+      "site": "travel.stackexchange.com",
+      "C_g_star_ratio": 3.5193450450866783,
+      "post_slope": -0.0032731816772797492,
+      "Q_fit": 0.0016995231495782193,
+      "g_star": 0.09973809630425444,
+      "C_pre_mean": 0.3510127750347558
+    },
+    {
+      "site": "interpersonal.stackexchange.com",
+      "C_g_star_ratio": 2.044070969968933,
+      "post_slope": 0.010530218761586945,
+      "Q_fit": -0.3789331866039596,
+      "g_star": 0.15024742615520334,
+      "C_pre_mean": 0.3071164021164021
+    },
+    {
+      "site": "philosophy.stackexchange.com",
+      "C_g_star_ratio": 1.2958948433073354,
+      "post_slope": -0.0011335346151808896,
+      "Q_fit": 0.0038313633714613937,
+      "g_star": 0.1285788736912062,
+      "C_pre_mean": 0.16662469937469934
+    },
+    {
+      "site": "cooking.stackexchange.com",
+      "C_g_star_ratio": 0.12757000956702264,
+      "post_slope": -0.00652537938252224,
+      "Q_fit": -0.09123925520121534,
+      "g_star": 0.7291366539552007,
+      "C_pre_mean": 0.09301596992073183
+    }
+  ]
+}
